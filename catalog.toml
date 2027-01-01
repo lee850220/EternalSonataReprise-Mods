@@ -11,6 +11,7 @@ published = [
     "costume_overlay",
     "costume_tints",
     "flags_overlay",
+    "font_override",
     "low_hp_alarm",
     "party_overlay",
     "save_anywhere",

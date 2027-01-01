@@ -1,0 +1,7 @@
+manifest_version = 2
+name = "Font Override"
+version = "1.0.0"
+game_version = "1.2.0"
+author = "lee850220"
+description = "Overrides in-game fonts (p1.fnt / p1_g.fnt) at startup using any .ttf/.otf/.ttc placed in fonts/, with per-glyph fallback to the base font."
+code = "font_override"
