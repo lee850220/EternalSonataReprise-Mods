@@ -1,0 +1,6 @@
+manifest_version = 2
+name = "Traditional Chinese Localization"
+version = "1.1.1"
+game_version = "1.2.0"
+author = "lee850220"
+description = "Full Traditional Chinese localization (LXGW WenKai TC SIL OFL 1.1 default font, PS3/XEX/cfdata text, UI textures, localized save locations, and font_charmap.tsv for runtime font override mods)."
