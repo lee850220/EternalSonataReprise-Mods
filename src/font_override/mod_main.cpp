@@ -568,7 +568,7 @@ class FontOverrideMod final : public rex::system::IModPlugin {
     runtime_ = ctx->runtime;
     if (ctx->mod_root && ctx->mod_root[0] != '\0') mod_root_ = std::filesystem::path(ctx->mod_root);
   }
-  void OnCreateDialogs(rex::ui::ImGuiDrawer*) override { ApplyFontOverride(); }
+  void OnModuleLaunched() override { ApplyFontOverride(); }
 
  private:
   void ApplyFontOverride() {
