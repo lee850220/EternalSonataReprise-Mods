@@ -226,9 +226,9 @@ bool LoadFontCharmapTsv(const std::filesystem::path& path,
     if (tab2 != std::string::npos) c1.resize(tab2);
     char* e0 = nullptr;
     char* e1 = nullptr;
-    unsigned long code = std::strtoul(c0.c_str(), &e0, 0);
-    unsigned long cp = std::strtoul(c1.c_str(), &e1, 0);
-    if (e0 != c0.c_str() && e1 != c1.c_str() && code <= 0xFFFF && cp > 0) {
+    unsigned long code = std::strtoul(c0.c_str(), &e0, 16);
+    unsigned long cp = std::strtoul(c1.c_str(), &e1, 16);
+    if (e0 != c0.c_str() && *e0 == '\0' && e1 != c1.c_str() && *e1 == '\0' && code <= 0xFFFF && cp > 0) {
       out_pairs.emplace_back(uint16_t(code), uint32_t(cp));
     }
   }
@@ -589,7 +589,7 @@ class FontOverrideMod final : public rex::system::IModPlugin {
       return;
     }
     uint64_t key = 14695981039346656037ULL;
-    HashString(key, "font_override_v1");
+    HashString(key, "font_override_v2");
     HashFileMeta(key, sel->regular_font);
     HashFileMeta(key, sel->bold_font);
     HashFileMeta(key, sel->charmap_path);
